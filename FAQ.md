@@ -1,11 +1,11 @@
 This is a page where we've answered some of the frequently asked questions we get. If you don't find the answer you're looking for please report it [here](https://github.com/ozonos/ozon-wiki/issues). Please note that this is **not** the documentation or a place to get technical support. Q&As are sorted into the following categories:
 
-* [Ozon](https://github.com/ozonos/ozon-wiki/wiki/FAQ#ozon)
-* [Atom](https://github.com/ozonos/ozon-wiki/wiki/FAQ#atom-es)
-* [Gaming](https://github.com/ozonos/ozon-wiki/wiki/FAQ#gaming)
-* [Development](https://github.com/ozonos/ozon-wiki/wiki/FAQ#development)
-* [Hardware](https://github.com/ozonos/ozon-wiki/wiki/FAQ#hardware)
-* [Other](https://github.com/ozonos/ozon-wiki/wiki/FAQ#other)
+* [Ozon](https://github.com/ozonos/ozonos.github.io/wiki/FAQ#ozon)
+* [Atom](https://github.com/ozonos/ozonos.github.io/wiki/FAQ#atom-es)
+* [Gaming](https://github.com/ozonos/ozonos.github.io/wiki/FAQ#gaming)
+* [Development](https://github.com/ozonos/ozonos.github.io/wiki/FAQ#development)
+* [Hardware](https://github.com/ozonos/ozonos.github.io/wiki/FAQ#hardware)
+* [Other](https://github.com/ozonos/ozonos.github.io/wiki/FAQ#other)
 
 
 
@@ -127,6 +127,19 @@ When you install Ozon you'll find a grand total of zero games installed. We reco
 # Development
 
 It wouldn't be opensource if user contributions weren't welcome. Here's some information regrading how you too can get involved.
+
+
+====
+##### What does Beta mean?
+
+
+What does Beta mean?
+
+The term Beta in software means that a product is incomplete and needs further testing before becoming a stable product.
+
+Ozon Beta is exactly that - incomplete. You won't find much in the way of gaming optimisations, some apps and parts of the desktop experience might be missing, the artwork will be incomplete, and we don't recommend letting your cat browse the web just yet.
+
+However that doesn't mean the beta is not usable - it is stable and polished enough for fearless users, so feel free to give it a whirl at your own risk.
 
 
 ====
