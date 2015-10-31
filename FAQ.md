@@ -132,9 +132,6 @@ It wouldn't be opensource if user contributions weren't welcome. Here's some inf
 ====
 ##### What does Beta mean?
 
-
-What does Beta mean?
-
 The term Beta in software means that a product is incomplete and needs further testing before becoming a stable product.
 
 Ozon Beta is exactly that - incomplete. You won't find much in the way of gaming optimisations, some apps and parts of the desktop experience might be missing, the artwork will be incomplete, and we don't recommend letting your cat browse the web just yet.
