@@ -47,6 +47,21 @@ But wait, there's more! In the final release we will have a application that wil
 Ozon follows the "When It's Ready" agenda, so we're not working on a given deadline. We're only a small team and unfortunately don't have the resources to work full time on the project. If we set a release date and we can't keep it we're putting an unmanageable amount of pressure on ourselves, but even worse we'd be letting our users down.
 
 
+====
+##### What are the system requirements?
+
+Minimum:
+* 1GHz Processor
+* 1GB System Memory
+* 10GB unallocated drive space
+* 3D-accelerated GPU
+
+Recommended:
+* 2GHz or faster Processor
+* 2GB or more System Memory
+* 20GB or more unallocated drive space
+* 3D-accelerated GPU
+
 
 ----
 # Atom ES
