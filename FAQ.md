@@ -12,7 +12,7 @@ This is a page where we've answered some of the frequently asked questions we ge
 ----
 # Ozon
 
-Ozon is the name we've given to our operating system, a distribution of [Linux](https://en.wikipedia.org/wiki/Linux).
+Ozon is the name we've given to our operating system, a distribution of [Linux](https://en.wikipedia.org/wiki/Linux). You can see a demo [on YouTube](https://www.youtube.com/watch?v=4Q9YazKJeTM).
 
 
 ====
