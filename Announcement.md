@@ -1,4 +1,4 @@
-Hi, /u/Foggalong here. You might know me from Numix and from Ozon as working on the icon theme and managing the GitHub repos. This is a long one so feel free to scroll to the **TL;DR** at the end. If you're here for the old with, [click here](https://github.com/ozonos/ozonos.github.io/wiki/Old-Home).
+Hi, /u/Foggalong here. You might know me from Numix and from Ozon as working on the icon theme and managing the GitHub repos. This is a long one so feel free to scroll to the [**TL;DR**](https://github.com/ozonos/ozonos.github.io/wiki/Announcement#tldr) at the end. If you're here for the old with, [click here](https://github.com/ozonos/ozonos.github.io/wiki/Old-Home).
 
 ------
 
@@ -50,4 +50,4 @@ We recommend you switch to [Korora](https://kororaproject.org/) - it's Fedora ba
 
 ------
 
-## So long, and thanks for all the fish!*
+### So long, and thanks for all the fish!
