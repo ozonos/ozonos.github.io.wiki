@@ -1,4 +1,4 @@
-Hi, /u/Foggalong here. You might know me from Numix and from Ozon as working on the icon theme and managing the GitHub repos. This is a long one so feel free to scroll to the [**TL;DR**](https://github.com/ozonos/ozonos.github.io/wiki/Announcement#tldr) at the end. If you're here for the old with, [click here](https://github.com/ozonos/ozonos.github.io/wiki/Old-Home).
+Hi, [Joshua Fogg](@Foggalong) here. You might know me from Numix and from Ozon as working on the icon theme and managing the GitHub repos. This is a long one so feel free to scroll to the [**TL;DR**](https://github.com/ozonos/ozonos.github.io/wiki/Announcement#tldr) at the end. If you're here for the old with, [click here](https://github.com/ozonos/ozonos.github.io/wiki/Old-Home).
 
 ------
 
@@ -34,7 +34,7 @@ One of the big things that came out of the merger is there's interest in using t
 
 > What will the other Ozon members be doing?
 
-/u/PaoloRotolo and I are the only two moving straight to Korora. The others have either taken an opportunity to call this a day or work on another project for a while first.
+[Paolo Rotolo](@PaoloRotolo) and I are the only two moving straight to Korora. The others have either taken an opportunity to call this a day or work on another project for a while first.
 
 
 > Can I keep using Ozon or Atom?
